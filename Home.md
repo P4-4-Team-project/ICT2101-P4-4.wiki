@@ -8,6 +8,9 @@ In the coming weeks we will be planning the requirements specification, doing up
 # Roles
 
 **Team Lead**: Kye 
+
 **Tech Lead/ UIUX**: Jian Wei
+
 **BackEnd/ Full Stack Developer**: Zafrulla
+
 **QA / Front End**: Jodie
