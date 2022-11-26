@@ -14,6 +14,9 @@ In the coming weeks we will be planning the requirements specification, doing up
 https://www.figma.com/file/t3FCB4Sp9Z77a1xoP0is7N/M3?node-id=0%3A1&t=zAc8mDnC0XXFpePd-1   <br/>
 Simply click the link above to access our prototype! [Secrutiy Company]
 
+## Link to video on Prototype
+https://youtu.be/tp5vtiB-OVA
+
 
 # Roles
 
